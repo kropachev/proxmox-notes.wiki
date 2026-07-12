@@ -2,9 +2,12 @@
 
 * [Установка и базовая настройка Proxmox VE 9](proxmox-setup-guide)
 * [Настройка TLS для веб-интерфейса Proxmox VE 9](proxmox-tls)
+* [Уведомления Proxmox в мессенджер](proxmox-messenger-notifications)
+  * [Бонус. Создание бота в Telegram](extra-telegram-bot-creation)
+  * [Бонус. Создание бота в Max](extra-max-bot-creation)
 * [Подготовка Proxmox к PCIe Passthrough](proxmox-pcie-passthrough)
 * [Создание виртуальной машины Linux (Ubuntu)](proxmox-creating-linux-vm)
 * [Создание виртуальной машины Windows 11](proxmox-creating-windows-vm)
 * [Создание виртуальной машины из qcow2-образа](proxmox-creating-vm-from-qcow2)
-  * [Бонус. Настройка TLS в Home Assistant](haos-tls-settings)
+  * [Бонус. Настройка TLS в Home Assistant](extra-haos-tls-settings)
 * [Создание виртуальной машины для LLM](proxmox-creating-llm-vm)

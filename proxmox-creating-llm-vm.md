@@ -34,7 +34,7 @@
 
 ## Проброс видеокарты в VM
 
-Выбираем созданную VM в списке слева, переходим в **Hardware → Add → PCI Device**.
+Выбираем созданную VM в списке слева, переходим в **Hardware - Add - PCI Device**.
 
 1. **Raw Device:** выбираем `0000:01:00` (адрес из `lspci`, тот, что закрепляли за `vfio-pci`).
 2. **All Functions:** включаем - захватит и видео `01:00.0`, и HDMI-аудио `01:00.1`.
@@ -312,7 +312,7 @@ Open WebUI - удобный веб-интерфейс к Ollama (похож на
 
 ### DNS-имя для VM
 
-Так же, как для веб-интерфейса Proxmox в статье [Настройка TLS](proxmox-tls), указываем соответствие в OpenWRT (**Network → DHCP and DNS**, поле Addresses):
+Так же, как для веб-интерфейса Proxmox в статье [Настройка TLS](proxmox-tls), указываем соответствие в OpenWRT (**Network - DHCP and DNS**, поле Addresses):
 
 ```
 /llm.kropachev.digital/192.168.1.50
